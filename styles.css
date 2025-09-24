@@ -1,0 +1,74 @@
+﻿:root{
+  --bg:#0f172a;
+  --bg-soft:#111827;
+  --text:#f9fafb;
+  --muted:#9ca3af;
+  --primary:#7c3aed;
+  --primary-2:#a855f7;
+  --surface:#1e293b;
+  --border:rgba(255,255,255,0.08);
+  --shadow:0 6px 20px rgba(0,0,0,0.45);
+}
+
+body{
+  margin:0;
+  font-family:"Segoe UI",sans-serif;
+  background:linear-gradient(180deg,var(--bg) 0%,var(--bg-soft) 100%);
+  color:var(--text);
+  min-height:100vh;
+}
+
+/* Barra superior */
+.header{
+  width:100%;
+  background:var(--surface);
+  padding:1rem 2rem;
+  text-align:center;
+  font-size:1.6rem;
+  font-weight:600;
+  box-shadow:var(--shadow);
+  position:sticky; /* se queda arriba al hacer scroll */
+  top:0;
+  z-index:100;
+}
+
+/* Contenedor general */
+.container{
+  max-width:1200px;
+  margin:2rem auto;
+  padding:1rem;
+}
+
+/* Tarjetas */
+.card{
+  background:rgba(255,255,255,0.05);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:1.5rem;
+  margin-bottom:1.5rem;
+  box-shadow:0 4px 15px rgba(0,0,0,0.25);
+  transition:transform .2s;
+}
+.card:hover{
+  transform:translateY(-3px);
+}
+
+/* Botones */
+.btn{
+  display:inline-block;
+  padding:.7rem 1.2rem;
+  border-radius:999px;
+  font-weight:600;
+  border:none;
+  cursor:pointer;
+  transition:all .2s;
+}
+.btn-primary{
+  background:linear-gradient(135deg,var(--primary),var(--primary-2));
+  color:#fff;
+  box-shadow:0 6px 18px rgba(124,58,237,.35);
+}
+.btn-primary:hover{
+  transform:translateY(-2px);
+  opacity:.9;
+}
